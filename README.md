@@ -1,6 +1,6 @@
 
 
-# Surrogate-assisted optimisation of a methane-fired combined cycle (ME3160 Project 1)
+# Surrogate-assisted optimisation of a methane-fired combined cycle 
 
 Brayton topping cycle (variable-cp ideal gas, Borgnakke & Sonntag Table A.6) + single-pressure HRSG + Rankine bottoming cycle (CoolProp water).
 Five design variables: pressure ratio `rp`, turbine inlet temperature `TIT`, steam drum pressure `Ps`, superheat temperature `Ts`, condenser pressure `Pcond`.
