@@ -1,0 +1,8 @@
+CoolProp
+numpy
+scipy
+pandas
+matplotlib
+statsmodels
+pymoo
+pytest

@@ -1,0 +1,112 @@
+=== (1) Constraint margins at candidate designs (margin >= 0 feasible; ACTIVE if margin < tolerance) ===
+
+single-objective GA (650 C, first run): eta = 53.832 %  Wnet = 52.84 MW  feasible = True
+   TIT        margin =    50.0000 K   slack
+   T4         margin =   101.3209 K   slack
+   stack      margin =    54.7775 K   slack
+   pinch      margin =   111.4396 K   slack
+   quality    margin =     0.0356 -   slack
+   approach   margin =     2.6849 K   ACTIVE
+   phi        margin =     0.1638 -   slack
+   superheat  margin =   251.2137 K   slack
+   variables at design-space bounds (NOT physical constraints): ['TIT=upper', 'Pcond=lower']
+   evaporator pinch (10 K) is imposed by construction in hrsg_solve -> always active, listed separately from the 'pinch' (economizer cold-end) margin
+
+GA best of 8 seeds (refined surrogate): eta = 53.911 %  Wnet = 54.44 MW  feasible = True
+   TIT        margin =    50.0000 K   slack
+   T4         margin =    82.4814 K   slack
+   stack      margin =    50.8500 K   slack
+   pinch      margin =   107.4683 K   slack
+   quality    margin =     0.0383 -   slack
+   approach   margin =     3.8885 K   ACTIVE
+   phi        margin =     0.1541 -   slack
+   superheat  margin =   263.0452 K   slack
+   variables at design-space bounds (NOT physical constraints): ['TIT=upper', 'Ps=upper', 'Pcond=lower']
+   evaporator pinch (10 K) is imposed by construction in hrsg_solve -> always active, listed separately from the 'pinch' (economizer cold-end) margin
+
+direct-model reference (DE + penalty): eta = 53.934 %  Wnet = 55.62 MW  feasible = True
+   TIT        margin =    50.0009 K   slack
+   T4         margin =    67.4920 K   slack
+   stack      margin =    45.9875 K   slack
+   pinch      margin =   102.6057 K   slack
+   quality    margin =     0.0467 -   slack
+   approach   margin =     0.0021 K   ACTIVE
+   phi        margin =     0.1467 -   slack
+   superheat  margin =   281.9233 K   slack
+   variables at design-space bounds (NOT physical constraints): ['TIT=upper', 'Ps=upper', 'Pcond=lower']
+   evaporator pinch (10 K) is imposed by construction in hrsg_solve -> always active, listed separately from the 'pinch' (economizer cold-end) margin
+
+Pareto max-efficiency: eta = 53.931 %  Wnet = 55.70 MW  feasible = True
+   TIT        margin =    50.0000 K   slack
+   T4         margin =    66.4403 K   slack
+   stack      margin =    45.2649 K   slack
+   pinch      margin =   101.8832 K   slack
+   quality    margin =     0.0460 -   slack
+   approach   margin =     2.5107 K   ACTIVE
+   phi        margin =     0.1462 -   slack
+   superheat  margin =   280.4644 K   slack
+   variables at design-space bounds (NOT physical constraints): ['TIT=upper', 'Ps=upper', 'Pcond=lower']
+   evaporator pinch (10 K) is imposed by construction in hrsg_solve -> always active, listed separately from the 'pinch' (economizer cold-end) margin
+
+Pareto knee point: eta = 53.857 %  Wnet = 57.92 MW  feasible = True
+   TIT        margin =    50.0000 K   slack
+   T4         margin =    34.6959 K   slack
+   stack      margin =    34.3234 K   slack
+   pinch      margin =    90.9417 K   slack
+   quality    margin =     0.0601 -   slack
+   approach   margin =     2.0549 K   ACTIVE
+   phi        margin =     0.1316 -   slack
+   superheat  margin =   312.6642 K   slack
+   variables at design-space bounds (NOT physical constraints): ['TIT=upper', 'Ps=upper', 'Pcond=lower']
+   evaporator pinch (10 K) is imposed by construction in hrsg_solve -> always active, listed separately from the 'pinch' (economizer cold-end) margin
+
+Pareto max-power: eta = 53.623 %  Wnet = 59.87 MW  feasible = True
+   TIT        margin =    50.0000 K   slack
+   T4         margin =     1.5341 K   ACTIVE
+   stack      margin =    21.1372 K   slack
+   pinch      margin =    77.7555 K   slack
+   quality    margin =     0.0681 -   slack
+   approach   margin =    16.6159 K   slack
+   phi        margin =     0.1176 -   slack
+   superheat  margin =   331.2650 K   slack
+   variables at design-space bounds (NOT physical constraints): ['TIT=upper', 'Ps=upper', 'Ts=upper', 'Pcond=lower']
+   evaporator pinch (10 K) is imposed by construction in hrsg_solve -> always active, listed separately from the 'pinch' (economizer cold-end) margin
+
+=== (2) Independent HRSG profile (gas/steam temperatures at all three sections) ===
+single-objective GA (650 C, first run): ok=True  min dT over all section ends = 7.68 K  evaporator-exit recompute residual = 2.27e-13 K  flags={'no_cross': np.True_, 'stack_not_clamped': np.True_, 'evap_pinch': True, 'sh_approach': np.True_, 'stack_matches': True}
+GA best of 8 seeds (refined surrogate): ok=True  min dT over all section ends = 8.89 K  evaporator-exit recompute residual = 1.14e-13 K  flags={'no_cross': np.True_, 'stack_not_clamped': np.True_, 'evap_pinch': True, 'sh_approach': np.True_, 'stack_matches': True}
+direct-model reference (DE + penalty): ok=True  min dT over all section ends = 5.00 K  evaporator-exit recompute residual = 0.00e+00 K  flags={'no_cross': np.True_, 'stack_not_clamped': np.True_, 'evap_pinch': True, 'sh_approach': np.True_, 'stack_matches': True}
+Pareto max-efficiency: ok=True  min dT over all section ends = 7.51 K  evaporator-exit recompute residual = -1.14e-13 K  flags={'no_cross': np.True_, 'stack_not_clamped': np.True_, 'evap_pinch': True, 'sh_approach': np.True_, 'stack_matches': True}
+Pareto knee point: ok=True  min dT over all section ends = 7.05 K  evaporator-exit recompute residual = -1.14e-13 K  flags={'no_cross': np.True_, 'stack_not_clamped': np.True_, 'evap_pinch': True, 'sh_approach': np.True_, 'stack_matches': True}
+Pareto max-power: ok=True  min dT over all section ends = 10.00 K  evaporator-exit recompute residual = -1.14e-13 K  flags={'no_cross': True, 'stack_not_clamped': np.True_, 'evap_pinch': True, 'sh_approach': np.True_, 'stack_matches': True}
+
+Sweep over 210 plant()-feasible designs: profile OK for 210; min dT overall = 6.35 K; min SH hot-end approach = 6.35 K; min eco cold-end dT = 50.92 K; max |evap residual| = 7.4e-13 K
+Any design with ok == False means the scalar margins were non-negative but the section-by-section profile is NOT physical -> inspect heat_recovery_design_sweep.csv.
+
+=== (3) Direct-model reference candidate (DE + penalty) vs refined GA ===
+reference: eta = 53.934 %  feasible = True  min margin = 0.0021 (approach)
+refined GA: eta = 53.911 %  feasible = True  min margin = 0.0383 (quality)
+gap (reference - GA) = +0.023 pp.  If the reference is infeasible (a margin < 0) its efficiency is NOT a valid upper bound: a penalty method can return a slightly infeasible point.
+
+=== (4) Surrogate near constraint boundaries (same 80/20 split as partB: rng(42) permutation) ===
+          target   rmse   n  rmse_near_boundary  false_feasible  false_infeasible
+        eta (pp) 0.2137  94                 NaN             NaN               NaN
+       margin T4 2.8691 100              7.2017             0.0               1.0
+    margin stack 3.3161  94              3.4527             1.0               0.0
+    margin pinch 3.3103  94             12.8436             1.0               0.0
+  margin quality 0.0050  94              0.0027             2.0               0.0
+ margin approach 2.8691 100              2.8296             1.0               0.0
+      margin phi 0.0007 100                 NaN             0.0               0.0
+margin superheat 1.1306 100              1.0381             0.0               0.0
+false_feasible = surrogate says margin >= 0 but the direct model says < 0: the failure that makes direct-model verification (and the GA safety buffers BUF) mandatory.
+Note: eta RMSE is in percentage points (0.21 pp), i.e. 0.0021 as a fraction -- not 0.21 % relative error.
+
+=== (5) Pareto recommendation: knee vs max-efficiency vs max-power (direct-model values) ===
+                                design  eta_pct  Wnet_MW  d_eta_vs_maxeta_pp  d_W_vs_maxeta_MW  d_W_vs_maxeta_pct  work_ratio_ST_GT  HRSG_eff     rp  Ps_bar    Ts_K
+                 Pareto max-efficiency   53.931   55.699               0.000             0.000              0.000             0.462     0.806 15.989    60.0 849.199
+                     Pareto knee point   53.857   57.920              -0.074             2.220              3.987             0.513     0.835 13.386    60.0 881.399
+                      Pareto max-power   53.623   59.866              -0.308             4.167              7.481             0.573     0.865 11.189    60.0 900.000
+GA best of 8 seeds (refined surrogate)   53.911   54.441              -0.020            -1.258             -2.259             0.438     0.789 17.533    60.0 831.780
+
+Knee vs max-efficiency: gives up 0.074 pp of efficiency for +2.22 MW (+4.0 %) more net power -> 0.033 pp per MW.
+The knee point is a TRADE-OFF recommendation (smaller machinery per MW), not the efficiency-maximising design; the max-efficiency design is the Pareto end point listed above.

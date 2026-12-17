@@ -1,0 +1,17 @@
+Refinement log:
+ round  n_front  n_feasible  n_nondominated_direct  max_eta_err_pp  mean_eta_err_pp  max_Wnet_err_MW  n_train
+     0      100          46                     24          0.3768           0.1926           0.1810      500
+     1      100         100                     82          0.0983           0.0569           0.0631      600
+
+GA multi-seed spread (650 C): eta_direct range 53.896-53.911 %, std 0.0052 pp; best feasible: eta=53.911 %, Wnet=54.4 MW
+
+Verified Pareto front: 82 designs, eta 53.62-53.93 %, Wnet 55.7-59.9 MW
+Knee point: rp=13.386, TIT=1500.000, Ps=60.000, Ts=881.399, Pcond=0.050, eta=53.86 %, Wnet=57.9 MW
+Single-objective dominated by front? True
+
+Active variable bounds at each HRSG-limit optimum (within 1 % of range):
+  500 C: bounds ['TIT=upper', 'Pcond=lower']; constraints active: T4 + approach; eta_direct=53.39 %
+  550 C: bounds ['TIT=upper', 'Pcond=lower']; constraints active: T4 + approach; eta_direct=53.81 %
+  600 C: bounds ['TIT=upper', 'Pcond=lower']; constraints active: approach; eta_direct=53.84 %
+  650 C: bounds ['TIT=upper', 'Pcond=lower']; constraints active: approach; eta_direct=53.83 %
+  700 C: bounds ['TIT=upper', 'Pcond=lower']; constraints active: approach; eta_direct=53.83 %

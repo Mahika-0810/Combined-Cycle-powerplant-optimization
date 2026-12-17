@@ -1,0 +1,49 @@
+design,constraint,margin,unit,status
+"single-objective GA (650 C, first run)",TIT,50.0,K,slack
+"single-objective GA (650 C, first run)",T4,101.32094387083282,K,slack
+"single-objective GA (650 C, first run)",stack,54.77746357113074,K,slack
+"single-objective GA (650 C, first run)",pinch,111.43964384132096,K,slack
+"single-objective GA (650 C, first run)",quality,0.035563189594729816,-,slack
+"single-objective GA (650 C, first run)",approach,2.684858439558411,K,ACTIVE
+"single-objective GA (650 C, first run)",phi,0.16378115555253908,-,slack
+"single-objective GA (650 C, first run)",superheat,251.2137369106954,K,slack
+GA best of 8 seeds (refined surrogate),TIT,50.0,K,slack
+GA best of 8 seeds (refined surrogate),T4,82.48136299732175,K,slack
+GA best of 8 seeds (refined surrogate),stack,50.849980058605354,K,slack
+GA best of 8 seeds (refined surrogate),pinch,107.46833594469473,K,slack
+GA best of 8 seeds (refined surrogate),quality,0.038262902419903266,-,slack
+GA best of 8 seeds (refined surrogate),approach,3.8884534439281424,K,ACTIVE
+GA best of 8 seeds (refined surrogate),phi,0.154099233400169,-,slack
+GA best of 8 seeds (refined surrogate),superheat,263.04519357018467,K,slack
+direct-model reference (DE + penalty),TIT,50.00089383904469,K,slack
+direct-model reference (DE + penalty),T4,67.49197282666341,K,slack
+direct-model reference (DE + penalty),stack,45.98754382152646,K,slack
+direct-model reference (DE + penalty),pinch,102.6057406619455,K,slack
+direct-model reference (DE + penalty),quality,0.0466705525801594,-,slack
+direct-model reference (DE + penalty),approach,0.002088226045657393,K,ACTIVE
+direct-model reference (DE + penalty),phi,0.14674227005845325,-,slack
+direct-model reference (DE + penalty),superheat,281.9232615856656,K,slack
+Pareto max-efficiency,TIT,50.00000912511928,K,slack
+Pareto max-efficiency,T4,66.44026160563385,K,slack
+Pareto max-efficiency,stack,45.26485296170051,K,slack
+Pareto max-efficiency,pinch,101.88319714584657,K,slack
+Pareto max-efficiency,quality,0.046024634161099476,-,slack
+Pareto max-efficiency,approach,2.510670913788317,K,ACTIVE
+Pareto max-efficiency,phi,0.1462369130946914,-,slack
+Pareto max-efficiency,superheat,280.4644265176296,K,slack
+Pareto knee point,TIT,50.00000361805701,K,slack
+Pareto knee point,T4,34.69591121176768,K,slack
+Pareto knee point,stack,34.323386746290225,K,slack
+Pareto knee point,pinch,90.9417428111085,K,slack
+Pareto knee point,quality,0.0600846450502176,-,slack
+Pareto knee point,approach,2.0549271350855634,K,ACTIVE
+Pareto knee point,phi,0.13162846894102337,-,slack
+Pareto knee point,superheat,312.6642003249608,K,slack
+Pareto max-power,TIT,50.00000130654962,K,slack
+Pareto max-power,T4,1.5341322914781585,K,ACTIVE
+Pareto max-power,stack,21.137151365556804,K,slack
+Pareto max-power,pinch,77.75550451982696,K,slack
+Pareto max-power,quality,0.06805543512588053,-,slack
+Pareto max-power,approach,16.615893467672436,K,slack
+Pareto max-power,phi,0.1175897325040986,-,slack
+Pareto max-power,superheat,331.26498531796506,K,slack
